@@ -25,7 +25,9 @@ public class DemotionMatrixFormatter {
             }
 
             if (log.getNotes() != null && !log.getNotes().isEmpty()) {
-                sb.append(String.format("%-6s | %-8s | %s%n", "", "", log.getNotes()));
+                for (String line : log.getNotes().split("\n")) {
+                    sb.append(String.format("%-6s | %-8s | %s%n", "", "", line));
+                }
             }
 
             StringBuilder tierSnapshot = new StringBuilder();
