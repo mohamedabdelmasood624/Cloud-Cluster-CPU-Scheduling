@@ -36,7 +36,6 @@ public class ACSAgingStrategy {
 
     //Hassib: created the helper method to prin the aging explanation logs 34an tb2a zai el pdfs bzbt
     //hassib: fa applyagin() works silently without printing what happened, fa h3ml el assisting function
-    // me4 fahem elsyntax kolo w el logic hena, i put it here as a placeholder for now until we make sure we know how it prints
     public List<String> buildAgingNotes(List<Process> tier2Queue, int currentTime, int agingInterval){
         List<String> notes = new ArrayList<>();
         if (tier2Queue == null || tier2Queue.isEmpty() || agingInterval <= 0) return notes;
